@@ -1,0 +1,39 @@
+# Cola de tareas Mac ⇄ AlienMoon (Modo Experto)
+
+Las sesiones de Claude del **Mac Mini** (sin gráfica, 24/7) y de **AlienMoon** (RTX 5070, ComfyUI)
+se reparten el trabajo con esta carpeta. El repositorio es público: aquí NUNCA va el token de Meta,
+contraseñas ni datos personales.
+
+## Reparto
+- **Mac**: investigar y verificar fuentes, guiones, carruseles, montaje y sonido, barrido de virales, aprobación del domingo, publicar.
+- **AlienMoon**: solo lo que necesita GPU (ComfyUI: planos de vídeo Wan 2.2, imágenes MOSS).
+
+## Flujo
+1. El Mac crea `pendiente/AAAA-MM-DD-nombre.json` con el encargo (plantilla abajo) y hace push.
+2. AlienMoon lo mueve a `en-curso/`, comprueba que ComfyUI responde en 127.0.0.1:8188
+   (si no, avisa a Simón para que lo abra y espera), genera los planos y mide el tiempo de cada uno.
+3. AlienMoon sube los resultados a `hecho/AAAA-MM-DD-nombre/` (mp4 de cada plano + `informe.json`
+   con tiempos y errores) y borra el encargo de `en-curso/`.
+4. El Mac recoge `hecho/…`, monta el reel (textos, sonido earshot, master −14 LUFS / ≤ −1 dBTP, QC)
+   y lo mete en la aprobación del domingo.
+
+Si AlienMoon está apagado, los encargos esperan en `pendiente/`.
+
+## Plantilla de encargo
+```json
+{
+  "id": "2026-12-10-falso-concurso-baile",
+  "pedido_por": "mac",
+  "para": "alienmoon",
+  "tipo": "planos_video",
+  "modelo": "wan2.2_t2v_14B + lightx2v 4 pasos",
+  "tamano": [480, 832],
+  "fps": 16,
+  "negativos": "text, letters, logo, watermark, children, brand",
+  "planos": [
+    {"id": "s1", "frames": 61, "seed": 1001, "prompt": "..."}
+  ],
+  "entregar_antes": "2026-12-06T20:00:00+01:00",
+  "notas": "Sin niños, sin logos, sin texto generado por IA."
+}
+```
