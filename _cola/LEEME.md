@@ -37,3 +37,9 @@ Si AlienMoon está apagado, los encargos esperan en `pendiente/`.
   "notas": "Sin niños, sin logos, sin texto generado por IA."
 }
 ```
+
+## Limpieza (norma de Simón: todo lo más vacío posible)
+- `media/<fecha-tema>/`: se borra en cuanto Instagram confirma la publicación (permalink recibido). En el repo solo queda lo pendiente de publicar.
+- `_cola/hecho/<id>/`: el Mac lo borra del repo en cuanto ha montado el reel.
+- AlienMoon: tras subir los planos a `_cola/hecho/`, borra `ComfyUI-Shared/output/<id>/` y vacía el historial de ComfyUI (POST /history {"clear": true}).
+- Nada de archivos temporales, zips ni versiones intermedias en el repo.
