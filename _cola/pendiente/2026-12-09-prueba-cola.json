@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-09-prueba-cola",
+  "pedido_por": "mac",
+  "para": "alienmoon",
+  "tipo": "planos_video",
+  "modelo": "wan2.2_t2v_14B + lightx2v 4 pasos",
+  "tamano": [480, 832],
+  "fps": 16,
+  "negativos": "text, letters, logo, watermark, children, people, person, face, hands, brand",
+  "planos": [
+    {"id": "s1", "frames": 49, "seed": 20261209, "prompt": "Slow cinematic dolly shot over a dark wooden desk at night, a glowing laptop screen casting soft blue light, a cup of coffee with gentle steam rising, shallow depth of field, moody tech atmosphere, no people"}
+  ],
+  "entregar_antes": "2026-12-10T14:00:00+01:00",
+  "notas": "ENCARGO DE PRUEBA de la cola (pedido por Simón). Un solo plano corto, sin personas, sin logos, sin texto. No se usa para ningún reel: el Mac lo revisa, guarda una copia y lo borra."
+}
