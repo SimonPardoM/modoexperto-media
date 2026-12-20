@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-24-subasta-centimo",
+  "pedido_por": "mac",
+  "para": "alienmoon",
+  "tipo": "planos_video",
+  "modelo": "wan2.2_t2v_14B + lightx2v 4 pasos",
+  "tamano": [480, 832],
+  "fps": 16,
+  "negativos": "text, letters, numbers, logo, watermark, brand, app icons, readable screen, children, deformed face, extra fingers",
+  "planos": [
+    {"id": "s1", "frames": 61, "seed": 2401, "prompt": "Macro close-up of an adult index finger tapping again and again on a glowing black smartphone screen held in a dark room, the screen shows only soft pink and cyan abstract light with no interface, neon reflections on the skin, slow push in, cinematic shallow depth of field."},
+    {"id": "s2", "frames": 65, "seed": 2402, "prompt": "Slow motion close-up of plain golden coins without any markings falling one by one from adult fingers onto a dark glossy table, each coin bouncing and glinting under pink and cyan neon light, cinematic, shallow depth of field."},
+    {"id": "s3", "frames": 77, "seed": 2403, "prompt": "Extreme close-up of a vintage chrome stopwatch with a plain dial without numbers, the second hand sweeping and jumping back, dark background with pink and cyan neon reflections on the metal, slow orbit, cinematic shallow depth of field."},
+    {"id": "s4", "frames": 77, "seed": 2404, "prompt": "Stacks of plain golden coins growing taller and taller on a dark table in a dim room lit by purple neon light, coins keep dropping onto the stacks from above, slow push in, cinematic, shallow depth of field."},
+    {"id": "s5", "frames": 77, "seed": 2405, "prompt": "An adult in a dark grey sweater seen from behind sitting on a sofa at night in a dim living room, face not visible, the cold light of a smartphone illuminating the hands, blurred warm Christmas tree lights in the background, slow dolly forward, cinematic."},
+    {"id": "s6", "frames": 61, "seed": 2406, "prompt": "A dark server room corridor with rows of black server racks and many small blinking blue and pink status lights, no people, slow dolly forward, cinematic, cold tones, light haze."},
+    {"id": "s7", "frames": 65, "seed": 2407, "prompt": "Close-up of adult hands calmly placing a black smartphone face down on a wooden table, warm blurred Christmas lights bokeh in the background, slow pull back, cinematic shallow depth of field, cozy evening light."}
+  ],
+  "entregar_antes": "2026-12-22T13:30:00+01:00",
+  "notas": "Reel del jueves 24/12 a las 9:00 (subasta de céntimo: «un móvil de 500 € por 12 €»). Sin niños, sin logos, sin texto ni números legibles, sin caras identificables; las pantallas del móvil solo con luz abstracta. Si un plano sale con texto, números o una interfaz legible, regenéralo con otra seed. Montaje en el Mac: cada plano va DEBAJO de la capa de textos ya hecha (overlay.webm con transparencia, en «Seguridad y recomendaciones/Reel subasta de céntimo/montaje/»), por este orden y tiempos: s1 0–3,6 s · s2 3,6–7,6 · s3 7,6–12,2 · s4 12,2–17,6 · s5 17,6–22,2 · s6 22,2–24,8 · s7 24,8–28 (planos escalados a 1080×1920, oscurecidos un 35 %, estirados con setpts si son más cortos que su tramo)."
+}
