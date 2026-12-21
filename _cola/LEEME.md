@@ -44,6 +44,14 @@ Si AlienMoon está apagado, los encargos esperan en `pendiente/`.
 - En los encargos: los negativos ya no llevan «text, letters» de forma general; llevan «logo, brand, watermark, misspelled text, gibberish text». Si un plano sale con una palabra mal escrita o una marca, se regenera con otra seed o se tapa en el montaje.
 - Cuando el texto importa (cifras, frases, nombres), se pone en el montaje del Mac encima del plano, no se pide a la IA.
 
+## Prompts que salgan bien a la primera (norma de Simón, 21/12/2026)
+Cada reintento cuesta un plano entero (2–2,5 min de GPU). En el encargo 2026-12-24-subasta-centimo, 4 de los 7 planos necesitaron 2 reintentos cada uno, y el tiempo pasó de ~17 a ~33 min. Antes de enviar un encargo, el Mac revisa cada prompt con estas reglas:
+1. **Wan no entiende las negaciones dentro del prompt.** «coins without any markings», «dial without numbers» o «screen with no interface» le hacen pensar justo en marcas, números e interfaz. Hay que describir lo que SÍ se ve: «smooth polished blank gold discs», «a completely blank white dial with only two thin hands», «the screen glows with a soft pink-to-cyan gradient».
+2. **Evita los objetos cuyo aspecto típico lleva texto o marca.** Moneda → sale Bitcoin o un busto de moneda real; cronómetro o reloj → números y marca inventada; móvil con la pantalla a la vista → interfaz de iPhone. Alternativas: «gold tokens» o «polished gold discs»; un reloj de arena en lugar de un cronómetro; el móvil de canto, de espaldas o con la pantalla desenfocada o fuera de plano.
+3. **Los negativos tienen que ser concretos para cada plano**, además de los generales: monedas → «bitcoin, cryptocurrency symbol, coin portrait, embossed relief»; relojes → «numerals, digits, brand name, crown logo, subdial»; móviles → «user interface, app icons, lock screen, clock, iphone».
+4. **Un sujeto y una acción por plano, con encuadre y cámara.** Ejemplo: «macro close-up, slow push in». Nada de listas largas de elementos.
+5. Si un concepto no funciona bien en Wan (texto o cifras concretas), no se pide a la IA: va en la capa de textos del montaje.
+
 ## Limpieza (norma de Simón: todo lo más vacío posible)
 - `media/<fecha-tema>/`: se borra en cuanto Instagram confirma la publicación (permalink recibido). En el repo solo queda lo pendiente de publicar.
 - `_cola/hecho/<id>/`: el Mac lo borra del repo en cuanto ha montado el reel.
