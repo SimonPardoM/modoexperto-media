@@ -29,14 +29,20 @@ Si AlienMoon está apagado, los encargos esperan en `pendiente/`.
   "modelo": "wan2.2_t2v_14B + lightx2v 4 pasos",
   "tamano": [480, 832],
   "fps": 16,
-  "negativos": "text, letters, logo, watermark, children, brand",
+  "negativos": "logo, brand, watermark, misspelled text, gibberish text, children, deformed face",
   "planos": [
     {"id": "s1", "frames": 61, "seed": 1001, "prompt": "..."}
   ],
   "entregar_antes": "2026-12-06T20:00:00+01:00",
-  "notas": "Sin niños, sin logos, sin texto generado por IA."
+  "notas": "Sin niños, sin logos ni marcas. Texto genérico solo si sale bien escrito."
 }
 ```
+
+## Texto en los planos (norma de Simón, 21/12/2026)
+- SÍ se permite texto genérico y BIEN ESCRITO en castellano dentro de la escena: rótulos de interfaz como «Correo», «Alarmas», «Carpetas», «Ajustes», con iconos genéricos (sobre, campana, carpeta).
+- NO: logos ni marcas reconocibles (iconos de Gmail, WhatsApp, Apple, Samsung, Windows, bancos…), interfaces que identifiquen un fabricante o una app real, ni texto MAL ESCRITO o pseudo-letras legibles que parezcan palabras rotas.
+- En los encargos: los negativos ya no llevan «text, letters» de forma general; llevan «logo, brand, watermark, misspelled text, gibberish text». Si un plano sale con una palabra mal escrita o una marca, se regenera con otra seed o se tapa en el montaje.
+- Cuando el texto importa (cifras, frases, nombres), se pone en el montaje del Mac encima del plano, no se pide a la IA.
 
 ## Limpieza (norma de Simón: todo lo más vacío posible)
 - `media/<fecha-tema>/`: se borra en cuanto Instagram confirma la publicación (permalink recibido). En el repo solo queda lo pendiente de publicar.
