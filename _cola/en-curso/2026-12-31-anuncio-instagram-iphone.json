@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-31-anuncio-instagram-iphone",
+ "pedido_por": "mac",
+ "para": "alienmoon",
+ "tipo": "planos_video",
+ "modelo": "wan2.2_t2v_14B + lightx2v 4 pasos",
+ "tamano": [
+  480,
+  832
+ ],
+ "fps": 16,
+ "negativos": "logo, brand, watermark, misspelled text, gibberish text, children, deformed face, deformed hands, extra fingers",
+ "planos": [
+  {
+   "id": "s1",
+   "frames": 61,
+   "seed": 3101,
+   "prompt": "close-up of a person's hand holding a smartphone in bed at night, the thumb slowly scrolling, the phone is seen from the back so its screen faces away from the camera and casts a soft blue glow on the white bedsheets, dark bedroom, shallow depth of field, slow push in, cinematic, realistic",
+   "negativos_extra": "user interface, app icons, lock screen, clock, iphone, apple logo, readable screen, face"
+  },
+  {
+   "id": "s2",
+   "frames": 65,
+   "seed": 3102,
+   "prompt": "extreme macro shot of a thumb gently swiping upward on a glossy glass surface that glows with a soft out-of-focus pink-to-blue gradient light, dark room, slow motion, shallow depth of field, cinematic, realistic",
+   "negativos_extra": "user interface, app icons, lock screen, clock, iphone, apple logo, readable screen, icons, letters on screen"
+  },
+  {
+   "id": "s3",
+   "frames": 73,
+   "seed": 3103,
+   "prompt": "a smartphone lying face down on a wooden bedside table at night, a faint cold blue light leaking from under its edges onto the wood grain, a glass of water beside it, slow dolly in, moody low-key lighting, cinematic, realistic",
+   "negativos_extra": "user interface, app icons, lock screen, clock, iphone, apple logo, readable screen, camera logo, brand on back"
+  },
+  {
+   "id": "s4",
+   "frames": 73,
+   "seed": 3104,
+   "prompt": "over-the-shoulder shot from behind of an adult sitting on a sofa at night looking down at a phone held low, the phone is a small soft blurred glow, the back of the head and shoulders only, dim warm lamp in the background, slow lateral pan, cinematic, realistic",
+   "negativos_extra": "user interface, app icons, lock screen, clock, iphone, apple logo, readable screen, visible face, profile face, children"
+  },
+  {
+   "id": "s5",
+   "frames": 77,
+   "seed": 3105,
+   "prompt": "close-up of a hand plugging a plain white charging cable into the bottom of a smartphone lying face down on a light wooden desk, soft morning window light, shallow depth of field, static camera, realistic",
+   "negativos_extra": "user interface, app icons, lock screen, clock, iphone, apple logo, readable screen, brand on back, camera logo"
+  },
+  {
+   "id": "s6",
+   "frames": 61,
+   "seed": 3106,
+   "prompt": "dark silhouette of a person seen from behind holding a phone to their ear, standing next to a large window at night, blurred warm city lights outside, slow push in, cinematic, realistic",
+   "negativos_extra": "user interface, app icons, lock screen, clock, iphone, apple logo, readable screen, visible face, reflection of face"
+  },
+  {
+   "id": "s7",
+   "frames": 61,
+   "seed": 3107,
+   "prompt": "a smartphone lying face down on a wooden table next to a white ceramic cup of coffee, gentle steam rising from the cup, soft calm daylight, slow push in, realistic",
+   "negativos_extra": "user interface, app icons, lock screen, clock, iphone, apple logo, readable screen, logo on cup, brand on back"
+  }
+ ],
+ "entregar_antes": "2026-12-30T13:30:00+01:00",
+ "notas": "Reel del jueves 31/12 9:00 (Instagram en iPhone sin actualizar). Sin niños, sin logos ni marcas, sin caras identificables. La pantalla del móvil NO debe verse nítida (de canto, de espaldas, boca abajo o desenfocada): nada de interfaz de iPhone ni de Instagram. Los rótulos van en el montaje del Mac. Añade negativos_extra a los generales en cada plano."
+}
