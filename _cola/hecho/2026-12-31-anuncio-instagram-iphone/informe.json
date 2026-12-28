@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-31-anuncio-instagram-iphone",
+ "generado_en": "AlienMoon",
+ "fecha": "2026-12-28",
+ "modelo": "wan2.2_t2v_14B + lightx2v 4 pasos",
+ "tamano": [
+  480,
+  832
+ ],
+ "fps": 16,
+ "comfyui_abierto_por_claude": true,
+ "tiempos_segundos": {
+  "s1": 115,
+  "s2": 129,
+  "s3": 143,
+  "s4": 142,
+  "s5": 154,
+  "s6": 119,
+  "s7": 120,
+  "s1_r1": 114,
+  "s3_r1": 136,
+  "s4_r1": 139,
+  "s5_r1": 146,
+  "s5_r2": 146,
+  "s6_r1": 110,
+  "s7_r1": 110,
+  "s6_r2": 109
+ },
+ "total_segundos": 1932,
+ "total_minutos": 32.2,
+ "planos": {
+  "s1": {
+   "archivo": "s1.mp4",
+   "origen": "s1_r1",
+   "seed": 4101,
+   "reintentos": 1,
+   "motivo": "seed 3101: pantalla visible de cara con interfaz tipo iPhone (isla dinámica) y pseudo-letras",
+   "texto": "ninguno legible; pantalla de canto, muy desenfocada",
+   "apto": true
+  },
+  "s2": {
+   "archivo": "s2.mp4",
+   "origen": "s2",
+   "seed": 3102,
+   "reintentos": 0,
+   "texto": "ninguno",
+   "apto": true,
+   "nota": "sale una mano abierta sobre cristal con gotas y luz rosa-azul (no un pulgar deslizando); 5 dedos correctos"
+  },
+  "s3": {
+   "archivo": "s3.mp4",
+   "origen": "s3_r1",
+   "seed": 4103,
+   "reintentos": 1,
+   "motivo": "seed 3103: móvil de pie con la pantalla a la vista y pseudo-interfaz ('A','R')",
+   "texto": "ninguno",
+   "apto": true,
+   "nota": "salen DOS móviles apoyados en forma de tienda (no boca abajo); pantalla sin interfaz, trasera con lector de huella genérico, sin logo"
+  },
+  "s4": {
+   "archivo": "s4.mp4",
+   "origen": "s4_r1",
+   "seed": 4104,
+   "reintentos": 1,
+   "motivo": "seed 3104: pantalla nítida con interfaz y perfil de cara visible",
+   "texto": "ninguno legible; pantalla clara con líneas de interfaz genérica borrosa",
+   "apto": true,
+   "nota": "cara no visible (nuca y oreja); la pantalla se ve algo, sin marca; valorar desenfocar en montaje"
+  },
+  "s5": {
+   "archivo": "s5.mp4",
+   "origen": "s5_r2",
+   "seed": 5105,
+   "reintentos": 2,
+   "motivo": "seed 3105: pantalla de inicio de iPhone con iconos reales de Apple (Teléfono, Mensajes, Safari, Música); seed 4105: pantalla de bloqueo con 'Charging' mal escrito",
+   "texto": "pseudo-texto en la pantalla ('ZG', 'GSA74') y botón de inicio tipo iPhone",
+   "apto": false,
+   "nota": "NO APTO tal cual: el móvil sale boca arriba en los 3 intentos. Recortar al conector/cable (mitad inferior derecha del encuadre) o tapar la pantalla en el montaje; si no, sustituir el plano o reescribir el prompt (p. ej. solo el cable y el conector en macro, sin el móvil entero)"
+  },
+  "s6": {
+   "archivo": "s6.mp4",
+   "origen": "s6",
+   "seed": 3106,
+   "reintentos": 2,
+   "motivo": "seed 3106 (entregado): al final se gira y se le ve la cara; seed 4106: cara de perfil nítida y pantalla visible; seed 5106 (s6_alt.mp4): cara de perfil desde ~1,2 s",
+   "texto": "ninguno",
+   "apto": "parcial",
+   "nota": "usar solo los primeros ~2 s (fotogramas 0–32): silueta de espaldas al teléfono junto al ventanal; lleva un segundo móvil en la otra mano. Desde ~2,5 s se ve la cara: cortar. Alternativa s6_alt.mp4: primer segundo (fotogramas 0–16) solo mano con móvil de pantalla en blanco sin interfaz, luego aparece la cara"
+  },
+  "s7": {
+   "archivo": "s7.mp4",
+   "origen": "s7_r1",
+   "seed": 4107,
+   "reintentos": 1,
+   "motivo": "seed 3107: cuchara imposible que atraviesa la taza",
+   "texto": "ninguno",
+   "apto": true,
+   "nota": "móvil apoyado de canto junto a la taza (no boca abajo), pantalla no visible, vapor visible"
+  }
+ },
+ "reintentos_totales": 8,
+ "incidencias": [
+  "s5 no ha salido limpio en 3 intentos (Wan saca el móvil boca arriba al enchufar el cable): necesita recorte/tapado o un prompt nuevo",
+  "s6 solo aprovechable ~2 s antes de que se vea la cara",
+  "Varios planos sacan el móvil de pie o de canto en lugar de boca abajo"
+ ]
+}
